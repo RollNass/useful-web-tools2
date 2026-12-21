@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Useful Web Tools</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 30px;
+  text-align: center;
+}
+.container {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+input, button {
+  padding: 12px;
+  margin: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Useful Web Tools</h1>
+<p>Free and simple everyday calculators.</p>
+
+<h2>Percentage Calculator</h2>
+<input id="number" type="number" placeholder="Enter number">
+<input id="percentage" type="number" placeholder="Enter percentage">
+<button onclick="calculate()">Calculate</button>
+<h3 id="result">Result will appear here</h3>
+
+</div>
+<script>
+function calculate() {
+  const number = Number(document.getElementById('number').value);
+  const percentage = Number(document.getElementById('percentage').value);
+  document.getElementById('result').textContent =
+    "Result: " + (number * percentage / 100);
+}
+</script>
+</body>
+</html>
